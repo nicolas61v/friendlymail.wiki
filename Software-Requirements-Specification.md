@@ -444,7 +444,7 @@ The system architecture must support horizontal scaling to accommodate growing u
 **Video Content:**
 - Project name: FriendlyMail - Intelligent Email Assistant
 - Problem: Email overload and repetitive responses consuming professional time
-- Team members: [To be specified]
+- Team members: Nicolás Vasquez, David Osorio, Antonia Muñoz
 - Solution: AI-powered email automation with contextual understanding
 - Top 12 prioritized functional requirements: FR01, FR02, FR03, FR04, FR05, FR06, FR07, FR08, FR09, FR18, FR17, FR20
 
@@ -452,16 +452,24 @@ The system architecture must support horizontal scaling to accommodate growing u
 
 ## 5. Project Management
 
-**GitHub Project:** [https://github.com/nicolas61v/friendlymail](https://github.com/nicolas61v/friendlymail)
+**GitHub Project:** https://github.com/nicolas61v/friendlymail
 
 **Top 10 Requirements Recorded:**
-1. FR01 - Email Account Connection
-2. FR02 - Email Synchronization  
+1. FR01 - Email Account Connection (linked to: connect the email library)
+2. FR02 - Email Synchronization (linked to: connect the email library)  
 3. FR03 - AI Context Configuration
 4. FR04 - Email Classification
-5. FR05 - Automated Response Generation
+5. FR05 - Automated Response Generation (linked to: select LLM)
 6. FR06 - Response Review and Approval
 7. FR07 - Automatic Response Sending
 8. FR08 - Working Hours Configuration
-9. FR18 - Email Priority Detection
+9. FR12 - Dashboard Overview (linked to: create the main dashboard)
 10. FR17 - Emergency Stop Functionality
+
+**Current Sprint Status:**
+- **Completed:** Repository creation
+- **In Progress:** LLM selection, email library integration, main dashboard development  
+- **Planned:** Frontend technology selection, app structure design, UX/UI implementation
+
+**Team Progress Tracking:**
+Tasks are managed through GitHub Projects kanban board with Todo → In Progress → Done workflow.
