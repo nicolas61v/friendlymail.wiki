@@ -1,1 +1,1 @@
-# This is our pitch for the project
+# Don’t you feel overwhelmed having your inbox full of irrelevant messages while you’re waiting for an extremely important email? That’s why we created FriendlyMail, a tool that will automatically and intelligently respond to those emails, allowing you to receive only the ones that truly matter. This tool is designed mainly for teachers and the entire education sector, but it’s also made for businesses and personal use.
