@@ -1,7 +1,7 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>Simple Project Management Documentation</h1>
-<h2>Weekly Meeting - September 8, 2025</h2>
+<h2>Weekly Meeting - September 6, 2025</h2>
 <h3>Team Progress Updates</h3>
 <p><strong>Juan Nicolas:</strong></p>
 <ul>
