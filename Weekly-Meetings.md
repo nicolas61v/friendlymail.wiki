@@ -50,9 +50,9 @@ Gmail OAuth Integration | Complete | 2 | Juan Nicolas
 Email Synchronization | Complete | 2 | Juan Nicolas
 AI Email Analysis | Complete | 2 | Juan Nicolas
 AI Response Generation | Complete | 2 | Juan Nicolas
-Dashboard Interface | Complete | 2 | Maria Antonia
+Dashboard Interface | Complete | 2 | Juan David
 AI Configuration | Complete | 2 | Maria Antonia
-Response Management | Complete | 2 | Juan Nicolas
+Response Management | Complete | 2 | Juan David
 Email Detail View | Complete | 2 | Maria Antonia
 Architecture Diagrams | Complete | 2 | Juan David
 Data Model Design | Complete | 2 | Juan David
