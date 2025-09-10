@@ -12,7 +12,7 @@ The mockups represent the actual application interfaces and demonstrate how the 
 
 ## 2.1 Dashboard Interface
 
-![Dashboard](screenshots/dashboard.png)
+screenshots/dashboard.png
 
 **Main Features:**
 - Gmail account connection status
