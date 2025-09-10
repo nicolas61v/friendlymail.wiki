@@ -12,7 +12,7 @@ The mockups represent the actual application interfaces and demonstrate how the 
 
 ## 2.1 Dashboard Interface
 
-screenshots/dashboard.png
+<img width="1897" height="982" alt="dashboard" src="https://github.com/user-attachments/assets/55939e81-6315-4eea-ba26-f03e0a2ed731" />
 
 **Main Features:**
 - Gmail account connection status
@@ -29,7 +29,7 @@ screenshots/dashboard.png
 
 ## 2.2 AI Configuration Interface
 
-![AI Configuration](screenshots/ai-config.png)
+<img width="1901" height="986" alt="ai-config" src="https://github.com/user-attachments/assets/7b6550f4-4fa4-4930-b9c9-5dd8c4a32ba7" />
 
 **Main Features:**
 - AI context setup form with role and description
@@ -47,7 +47,7 @@ screenshots/dashboard.png
 
 ## 2.3 AI Responses Management Interface
 
-![AI Responses](screenshots/ai-responses.png)
+<img width="1903" height="984" alt="ai-responses" src="https://github.com/user-attachments/assets/5badfb25-8e9c-4386-b069-40198b503518" />
 
 **Main Features:**
 - Statistics dashboard showing AI performance metrics
@@ -65,7 +65,7 @@ screenshots/dashboard.png
 
 ## 2.4 Email Detail Interface
 
-![Email Detail](screenshots/email-detail.png)
+<img width="1878" height="987" alt="email-detail" src="https://github.com/user-attachments/assets/95263d4a-cfa2-4842-9599-0b80b7bf0ae2" />
 
 **Main Features:**
 - Complete email metadata display
