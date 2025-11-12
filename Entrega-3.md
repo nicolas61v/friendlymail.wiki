@@ -16,7 +16,7 @@ This document contains all the required elements for Deliverable 3 of the ST0251
 - Detail technology names and versions for each node
 
 **Diagram**:
-[Insert diagram here - Responsible: Team member]
+<img width="651" height="506" alt="Diagrama de despligue1 drawio" src="https://github.com/user-attachments/assets/72c8b261-1c6f-4d4c-9ad8-79b96a70c499" />
 
 ---
 
@@ -31,7 +31,8 @@ This document contains all the required elements for Deliverable 3 of the ST0251
 - Explicitly indicate changes made compared to previous deliverables
 
 **Diagram**:
-[Insert diagram here - Responsible: Team member]
+
+<img width="771" height="421" alt="Diagrama de componentes drawio" src="https://github.com/user-attachments/assets/068ace1e-c330-41e9-836d-a99bdb02597f" />
 
 ---
 
@@ -45,7 +46,8 @@ This document contains all the required elements for Deliverable 3 of the ST0251
 - Explicitly indicate changes made compared to previous deliverables
 
 **Diagram**:
-[Insert diagram here - Responsible: Team member]
+
+<img width="501" height="901" alt="Diagrama de datos relacional drawio" src="https://github.com/user-attachments/assets/c31db4c0-1b15-49e9-882a-e320a14f1e42" />
 
 ---
 
