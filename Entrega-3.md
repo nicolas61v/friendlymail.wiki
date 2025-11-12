@@ -153,7 +153,7 @@ This document contains all the required elements for Deliverable 3 of the ST0251
 - Clear presentation without reading
 
 **Video Link**:
-[Insert link here]
+[[Insert link here]](https://vimeo.com/1136283998?share=copy&fl=sv&fe=ci)
 
 ---
 
