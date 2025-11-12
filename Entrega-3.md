@@ -193,6 +193,69 @@ This document contains all the required elements for Deliverable 3 of the ST0251
 
 ---
 
+### 5.2 Weekly Meetings
+
+**Status**: ✅ Completed
+
+**Description**: Weekly meetings recorded where each team member reports progress and identifies obstacles. Meetings document individual contributions and team synchronization.
+
+**Format**:
+- Regular weekly team meetings
+- Each member responds to three questions
+- Documentation of sprint progress
+
+**Meeting Structure**:
+
+#### **What did you do last week?**
+- Technical implementations and contributions
+- Features developed and bugs fixed
+- Documentation and support tasks
+
+#### **What will you do this week?**
+- Planned tasks for upcoming week
+- Features to be implemented
+- Testing and deployment activities
+
+#### **Obstacles?**
+- Blockers or challenges encountered
+- Dependencies waiting on other team members
+- External limitations or resource constraints
+
+**Team Progress Documentation**:
+
+| Team Member | Last Week | This Week | Obstacles |
+|------------|-----------|-----------|-----------|
+| Nicolás | OAuth integration, Email processing, Dashboard development | Multi-account support, AI roles system, Performance optimization | None |
+| David | UML diagrams, System architecture, Component design | Deployment diagrams, Database optimization, Infrastructure setup | Minor diagram notation adjustments |
+| Antonia | UI/UX design, Interface development, User testing | Final UI polish, Brand integration, Screenshots documentation | Design refinements for consistency |
+
+**Requirements Status Overview**:
+
+| Requirement | Status | Sprint | Responsible |
+|------------|--------|--------|------------|
+| Multi-Account Email Integration | Complete | 3 | Nicolás |
+| OAuth2 Authentication (Gmail/Outlook) | Complete | 3 | Nicolás |
+| Email Synchronization | Complete | 3 | Nicolás |
+| AI Email Analysis & Classification | Complete | 3 | Nicolás |
+| AI Response Generation | Complete | 3 | Nicolás |
+| Dashboard Interface | Complete | 3 | David |
+| AI Role Configuration | Complete | 3 | David |
+| Response Management & Approval | Complete | 3 | Nicolás |
+| Email Detail View | Complete | 3 | Antonia |
+| Real-Time Monitoring | Complete | 3 | Nicolás |
+| Architecture Diagrams | In Progress | 3 | David |
+| Data Model Design | In Progress | 3 | David |
+| Brand Integration | Complete | 3 | Antonia |
+
+**Sprint 3 Status**: 10/12 requirements completed (83%)
+
+**Product Owner Meetings**:
+- Regular feedback sessions with stakeholder
+- Requirements validation and clarification
+- User feedback integration into development
+
+---
+
 ### 5.3 Retrospective (Sprint Retrospective)
 
 **Status**: ⏳ Pending
