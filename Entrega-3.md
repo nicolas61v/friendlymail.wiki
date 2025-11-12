@@ -42,7 +42,7 @@ This document contains all the required elements for Deliverable 3 of the ST0251
 
 **UML Requirements**:
 - Use standard graphical notation for RDS
-- Design using tools such as GenMyModel
+- Design using tools such as Draw.io
 - Explicitly indicate changes made compared to previous deliverables
 
 **Diagram**:
