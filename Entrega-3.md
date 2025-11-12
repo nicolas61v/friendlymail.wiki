@@ -100,7 +100,7 @@ This document contains all the required elements for Deliverable 3 of the ST0251
 
 ### 3.1 Commits
 
-**Status**: ✅ Completed
+**Status**: Completed
 
 **Description**: The GitHub repository includes commits from each team member with descriptive and clear comments.
 
@@ -187,7 +187,7 @@ This document contains all the required elements for Deliverable 3 of the ST0251
 
 ### 5.1 Backlog
 
-**Status**: ✅ Completed
+**Status**: Completed
 
 **Description**: Requirements in requested structure with acceptance criteria, updated status, tasks and assigned responsible parties.
 
@@ -197,7 +197,7 @@ This document contains all the required elements for Deliverable 3 of the ST0251
 
 ### 5.2 Weekly Meetings
 
-**Status**: ✅ Completed
+**Status**: Completed
 
 **Description**: Weekly meetings recorded where each team member reports progress and identifies obstacles. Meetings document individual contributions and team synchronization.
 
@@ -260,7 +260,7 @@ This document contains all the required elements for Deliverable 3 of the ST0251
 
 ### 5.3 Retrospective (Sprint Retrospective)
 
-**Status**: ⏳ Pending
+**Status**: Pending
 
 **Description**: Sprint Retrospective recorded after Sprint Review. Must answer:
 
@@ -283,7 +283,7 @@ This document contains all the required elements for Deliverable 3 of the ST0251
 
 ### 6.1 General Information
 
-**Status**: ✅ Completed
+**Status**: Completed
 
 **Description**: Presentation of the requirements developed in this Sprint to the team/instructor.
 
