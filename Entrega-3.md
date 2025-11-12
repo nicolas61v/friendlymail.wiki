@@ -55,16 +55,16 @@ Este documento contiene todos los elementos requeridos para la Entrega 3 del cur
 
 ### 2.1 Logo
 
-**Tipo**: [Isotype / Logotype / Logo]
 
 **Logo**:
-[Insertar imagen del logo aquí - Responsable: Compañera]
+<img width="587" height="334" alt="image" src="https://github.com/user-attachments/assets/7c6949cb-9021-4212-8f8b-b32dd4a2ba7e" />
+
 
 ---
 
 ### 2.2 Slogan
 
-**Slogan**: [Insertar eslogan aquí - Responsable: Compañera]
+**Slogan**: <img width="583" height="294" alt="image" src="https://github.com/user-attachments/assets/f00c01d8-6272-4e02-a605-66eb132900e8" />
 
 ---
 
@@ -73,7 +73,7 @@ Este documento contiene todos los elementos requeridos para la Entrega 3 del cur
 **Descripción**: Paleta de colores oficial del proyecto
 
 **Colores**:
-[Insertar paleta de colores aquí - Responsable: Compañera]
+<img width="595" height="340" alt="image" src="https://github.com/user-attachments/assets/9bdb762c-c86c-4c98-984b-3aaf4402959a" />
 
 ---
 
@@ -82,7 +82,15 @@ Este documento contiene todos los elementos requeridos para la Entrega 3 del cur
 **Descripción**: Capturas de pantalla de las interfaces principales del producto mostrando la integración de elementos de identidad de marca.
 
 **Capturas**:
-[Insertar screenshots aquí - Responsable: Compañera]
+
+<img width="1360" height="611" alt="image" src="https://github.com/user-attachments/assets/2c780a9b-e038-467c-85fa-c3f8e0563916" />
+--
+<img width="1365" height="613" alt="image" src="https://github.com/user-attachments/assets/42ef21c2-780c-4ff1-9934-25a2a93fdded" />
+--
+<img width="1347" height="601" alt="image" src="https://github.com/user-attachments/assets/e543e7fa-2d8b-4085-9724-6dec049ca12d" />
+--
+<img width="1361" height="607" alt="image" src="https://github.com/user-attachments/assets/ef9acd91-a222-4afd-821e-5a7c02ac5d5b" />
+
 
 ---
 
@@ -97,7 +105,7 @@ Este documento contiene todos los elementos requeridos para la Entrega 3 del cur
 **Responsable**: Nicolás, David, Antonia
 
 **Cambios principales documentados**:
-- Integración OAuth con Gmail y Outlook
+- Integración OAuth con Gmail
 - Sistema de IA semántica para análisis de emails
 - Aprobación y envío automático de respuestas
 - Mejoras en UX/UI
@@ -107,7 +115,7 @@ Este documento contiene todos los elementos requeridos para la Entrega 3 del cur
 
 ### 3.2 requirements.txt
 
-**Estado**: ✅ Completado
+**Estado**: Completado
 
 **Descripción**: Archivo que lista todas las librerías requeridas necesarias para ejecutar el programa.
 
@@ -117,7 +125,7 @@ Este documento contiene todos los elementos requeridos para la Entrega 3 del cur
 
 ### 3.3 README
 
-**Estado**: ✅ Completado
+**Estado**: Completado
 
 **Descripción**: Instrucciones claras para ejecutar el programa, incluyendo comandos necesarios y sus parámetros.
 
@@ -185,23 +193,6 @@ Este documento contiene todos los elementos requeridos para la Entrega 3 del cur
 
 ---
 
-### 5.2 Weekly Meetings
-
-**Estado**: ✅ Completado
-
-**Descripción**: Grabaciones de reuniones semanales donde cada estudiante responde:
-- ¿Qué hiciste la semana pasada?
-- ¿Qué vas a hacer esta semana?
-- ¿Hay obstáculos en el camino?
-
-**Requisitos adicionales**:
-- Reuniones con Product Owner grabadas
-- Actividades de seguimiento con project managers participadas y grabadas
-
-**Ubicación**: [Enlace a Reuniones]
-
----
-
 ### 5.3 Retrospective (Sprint Retrospective)
 
 **Estado**: ⏳ Pendiente
@@ -247,29 +238,5 @@ Este documento contiene todos los elementos requeridos para la Entrega 3 del cur
 - Requisitos de mayor valor para el producto final
 
 ---
-
-## 📋 Resumen de Entregas Completadas vs Pendientes
-
-| Componente | Estado | Responsable |
-|-----------|--------|-------------|
-| Deployment Diagram | ⏳ En progreso | Compañera |
-| Component Diagram | ⏳ En progreso | Compañera |
-| Data Model | ⏳ En progreso | Compañera |
-| Logo | ⏳ En progreso | Compañera |
-| Slogan | ⏳ En progreso | Compañera |
-| Color Palette | ⏳ En progreso | Compañera |
-| Brand Screenshots | ⏳ En progreso | Compañera |
-| Repository | ✅ Completado | Equipo |
-| requirements.txt | ✅ Completado | Equipo |
-| README | ✅ Completado | Equipo |
-| Video | ⏳ Por grabar | Equipo |
-| Backlog | ✅ Completado | Equipo |
-| Weekly Meetings | ✅ Completado | Equipo |
-| Retrospective | ⏳ Por grabar | Equipo |
-| Sprint Review | ✅ Completado | Equipo |
-
----
-
-**Última actualización**: [Insertar fecha]
 
 **Equipo responsable**: FriendlyMail Team
