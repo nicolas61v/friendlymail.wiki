@@ -1,6 +1,6 @@
 # Deliverable 3: MVP
 
-Este documento contiene todos los elementos requeridos para la Entrega 3 del curso ST0251.
+This document contains all the required elements for Deliverable 3 of the ST0251 course.
 
 ---
 
@@ -8,50 +8,50 @@ Este documento contiene todos los elementos requeridos para la Entrega 3 del cur
 
 ### 1.1 Deployment Diagram
 
-**Descripción**: Diagrama que ilustra la integración de elementos del sistema (software, hardware y redes) necesarios para la funcionalidad requerida. Incluye tecnologías específicas con versiones.
+**Description**: Diagram illustrating the integration of system elements (software, hardware, and networks) necessary for the required functionality. Includes specific technologies with versions.
 
-**Requisitos UML**:
-- Usar notación gráfica estándar UML
-- Indicar explícitamente los cambios realizados respecto a entregas anteriores
-- Detallar nombres y versiones de tecnologías para cada nodo
+**UML Requirements**:
+- Use standard UML graphical notation
+- Explicitly indicate changes made compared to previous deliverables
+- Detail technology names and versions for each node
 
-**Diagrama**:
-[Insertar diagrama aquí - Responsable: Compañera]
+**Diagram**:
+[Insert diagram here - Responsible: Team member]
 
 ---
 
 ### 1.2 Component Diagram
 
-**Descripción**: Diagrama que muestra los módulos de software y sus relaciones de dependencia. Incluye descripción general de arquitectura y detalles de cada módulo.
+**Description**: Diagram showing software modules and their dependency relationships. Includes general architectural description and details of each module.
 
-**Requisitos UML**:
-- Usar notación gráfica estándar UML
-- Incluir descripción arquitectónica general
-- Proporcionar descripción para cada módulo
-- Indicar explícitamente los cambios realizados respecto a entregas anteriores
+**UML Requirements**:
+- Use standard UML graphical notation
+- Include general architectural description
+- Provide description for each module
+- Explicitly indicate changes made compared to previous deliverables
 
-**Diagrama**:
-[Insertar diagrama aquí - Responsable: Compañera]
+**Diagram**:
+[Insert diagram here - Responsible: Team member]
 
 ---
 
 ### 1.3 Data Model
 
-**Descripción**: Modelo Relacional de Base de Datos (RDS) mejorado según los requisitos del sprint actual.
+**Description**: Improved Relational Database Model (RDS) according to current sprint requirements.
 
-**Requisitos UML**:
-- Usar notación gráfica estándar para RDS
-- Diseño en herramientas como GenMyModel
-- Indicar explícitamente los cambios realizados respecto a entregas anteriores
+**UML Requirements**:
+- Use standard graphical notation for RDS
+- Design using tools such as GenMyModel
+- Explicitly indicate changes made compared to previous deliverables
 
-**Diagrama**:
-[Insertar diagrama aquí - Responsable: Compañera]
+**Diagram**:
+[Insert diagram here - Responsible: Team member]
 
 ---
 
 ## 2. Corporate Image
 
-**Descripción**: Elementos que determinan la identidad visual y de marca del proyecto.
+**Description**: Elements that determine the visual and brand identity of the project.
 
 ### 2.1 Logo
 
@@ -70,18 +70,18 @@ Este documento contiene todos los elementos requeridos para la Entrega 3 del cur
 
 ### 2.3 Color Palette
 
-**Descripción**: Paleta de colores oficial del proyecto
+**Description**: Official color palette of the project
 
-**Colores**:
+**Colors**:
 <img width="595" height="340" alt="image" src="https://github.com/user-attachments/assets/9bdb762c-c86c-4c98-984b-3aaf4402959a" />
 
 ---
 
 ### 2.4 Brand Identity in Product
 
-**Descripción**: Capturas de pantalla de las interfaces principales del producto mostrando la integración de elementos de identidad de marca.
+**Description**: Screenshots of the main interfaces of the product showing the integration of brand identity elements.
 
-**Capturas**:
+**Screenshots**:
 
 <img width="1360" height="611" alt="image" src="https://github.com/user-attachments/assets/2c780a9b-e038-467c-85fa-c3f8e0563916" />
 --
@@ -98,86 +98,86 @@ Este documento contiene todos los elementos requeridos para la Entrega 3 del cur
 
 ### 3.1 Commits
 
-**Estado**: ✅ Completado
+**Status**: ✅ Completed
 
-**Descripción**: El repositorio de GitHub incluye commits de cada miembro del equipo con comentarios descriptivos y claros.
+**Description**: The GitHub repository includes commits from each team member with descriptive and clear comments.
 
-**Responsable**: Nicolás, David, Antonia
+**Responsible**: Nicolás, David, Antonia
 
-**Cambios principales documentados**:
-- Integración OAuth con Gmail
-- Sistema de IA semántica para análisis de emails
-- Aprobación y envío automático de respuestas
-- Mejoras en UX/UI
-- Temporalización de respuestas
+**Main documented changes**:
+- OAuth integration with Gmail
+- Semantic AI system for email analysis
+- Automatic approval and sending of responses
+- UX/UI improvements
+- Response timing
 
 ---
 
 ### 3.2 requirements.txt
 
-**Estado**: Completado
+**Status**: Completed
 
-**Descripción**: Archivo que lista todas las librerías requeridas necesarias para ejecutar el programa.
+**Description**: File listing all required libraries needed to run the program.
 
-**Ubicación**: `/requirements.txt`
+**Location**: `/requirements.txt`
 
 ---
 
 ### 3.3 README
 
-**Estado**: Completado
+**Status**: Completed
 
-**Descripción**: Instrucciones claras para ejecutar el programa, incluyendo comandos necesarios y sus parámetros.
+**Description**: Clear instructions for running the program, including necessary commands and their parameters.
 
-**Ubicación**: `/README.md`
+**Location**: `/README.md`
 
-**Incluye**:
-- Requisitos previos
-- Instrucciones de instalación
-- Comandos para ejecutar
-- Parámetros de configuración
+**Includes**:
+- Prerequisites
+- Installation instructions
+- Commands to run
+- Configuration parameters
 
 ---
 
 ## 4. Video
 
-### 4.1 Información General
+### 4.1 General Information
 
-**Duración**: 4-5 minutos (00:04:00 a 00:05:00)
+**Duration**: 4-5 minutes (00:04:00 to 00:05:00)
 
-**Requisitos**:
-- Link accesible (YouTube, Vimeo)
-- Todos los miembros del equipo deben aparecer
-- Presentación clara sin leer
+**Requirements**:
+- Accessible link (YouTube, Vimeo)
+- All team members must appear
+- Clear presentation without reading
 
-**Link del Video**:
-[Insertar link aquí]
+**Video Link**:
+[Insert link here]
 
 ---
 
-### 4.2 Estructura del Video
+### 4.2 Video Structure
 
 #### **[00:01:00] Pitch**
-- Presentado por: [Nombre del miembro]
-- Contenido:
-  - Nombre del equipo
-  - Nombre del proyecto
-  - Problema identificado
-  - Solución propuesta
-  - Dónde están ahora y dónde quieren llegar
+- Presented by: [Team member name]
+- Content:
+  - Team name
+  - Project name
+  - Problem identified
+  - Proposed solution
+  - Current state and future direction
 
-#### **[00:01:00] Explicación de Requisitos**
-- Explicación (sin leer) de los requisitos abordados en esta entrega
-- Diferencias respecto a entregas anteriores
+#### **[00:01:00] Requirements Explanation**
+- Explanation (without reading) of the requirements addressed in this delivery
+- Differences compared to previous deliverables
 
-#### **[00:02:00] Evidencia de Cumplimiento**
-- Demostración de funcionalidades implementadas
-- Evidencia de cumplimiento de requisitos planeados para esta iteración
-- Features más representativas del problema
+#### **[00:02:00] Compliance Evidence**
+- Demonstration of implemented features
+- Evidence of compliance with planned requirements for this iteration
+- Most representative features of the problem
 
-#### **[00:01:00] Feedback de Stakeholders**
-- Evidencia de percepción del Product Owner
-- Evidencia de percepción de usuarios potenciales
+#### **[00:01:00] Stakeholder Feedback**
+- Evidence of Product Owner perception
+- Evidence of potential users' perception
 
 ---
 
@@ -185,58 +185,58 @@ Este documento contiene todos los elementos requeridos para la Entrega 3 del cur
 
 ### 5.1 Backlog
 
-**Estado**: ✅ Completado
+**Status**: ✅ Completed
 
-**Descripción**: Requisitos en estructura solicitada con criterios de aceptación, estado actualizado, tareas y responsables asignados.
+**Description**: Requirements in requested structure with acceptance criteria, updated status, tasks and assigned responsible parties.
 
-**Ubicación**: [Enlace a Backlog]
+**Location**: [Link to Backlog]
 
 ---
 
 ### 5.3 Retrospective (Sprint Retrospective)
 
-**Estado**: ⏳ Pendiente
+**Status**: ⏳ Pending
 
-**Descripción**: Retrospectiva del Sprint grabada después de Sprint Review. Debe responder:
+**Description**: Sprint Retrospective recorded after Sprint Review. Must answer:
 
-**Preguntas a Responder**:
-1. ¿Qué deberíamos continuar haciendo? (Prácticas exitosas)
-2. ¿Qué deberíamos empezar a hacer? (Mejoras de procesos)
-3. ¿Qué deberíamos dejar de hacer? (Problemas y cuellos de botella)
+**Questions to Answer**:
+1. What should we continue doing? (Best practices)
+2. What should we start doing? (Process improvements)
+3. What should we stop doing? (Problems and bottlenecks)
 
-**Formato**:
-- Grabación con audio/video
-- Participación de todo el equipo
-- Duración: [Especificar duración]
+**Format**:
+- Recording with audio/video
+- Participation from entire team
+- Duration: [Specify duration]
 
-**Link de la Retrospectiva**:
-[Insertar link aquí]
+**Retrospective Link**:
+[Insert link here]
 
 ---
 
 ## 6. Sprint Review
 
-### 6.1 Información General
+### 6.1 General Information
 
-**Estado**: ✅ Completado
+**Status**: ✅ Completed
 
-**Descripción**: Presentación de los requisitos desarrollados en este Sprint ante el equipo/profesor.
+**Description**: Presentation of the requirements developed in this Sprint to the team/instructor.
 
-**Nota**: La revisión se realiza durante la clase.
-
----
-
-### 6.2 Estructura de la Presentación
-
-#### **Pitch** (Presentado por UN miembro)
-- Descripción clara y concisa del proyecto
-- Problema y solución
-
-#### **Demo de Funcionalidad**
-- Demostración por parte de los miembros del equipo
-- Funcionalidades más representativas del problema
-- Requisitos de mayor valor para el producto final
+**Note**: The review is conducted during class time.
 
 ---
 
-**Equipo responsable**: FriendlyMail Team
+### 6.2 Presentation Structure
+
+#### **Pitch** (Presented by ONE team member)
+- Clear and concise description of the project
+- Problem and solution
+
+#### **Feature Demonstration**
+- Demonstration by team members
+- Most representative features of the problem
+- Highest value requirements for the final product
+
+---
+
+**Responsible Team**: FriendlyMail Team
