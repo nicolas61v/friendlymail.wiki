@@ -139,12 +139,54 @@ This document contains all the required elements for Deliverable 4 of the ST0251
 
 **Status**: Completed
 
-**Description**: Requirements in the requested structure with acceptance criteria, updated status, tasks and responsible individuals.
+**Description**: Project backlog with all tasks organized by status. Tasks are tracked in GitHub Projects and completed across all sprints.
 
-| Requirement | Description | Status | Sprint | Acceptance Criteria | Responsible |
-|---|---|---|---|---|---|
-| [Requirement 1] | [Description] | Complete/In Progress | [Sprint #] | [Criteria] | [Team Member] |
-| [Requirement 2] | [Description] | Complete/In Progress | [Sprint #] | [Criteria] | [Team Member] |
+#### **DONE (18 Completed Tasks)**
+
+| Task ID | Task Name | Acceptance Criteria | Sprint | Responsible |
+|---|---|---|---|---|
+| pdffindugal #12 | Create app structure | App folder structure created and organized | 1 | Nicolás |
+| pdffindugal #14 | Select LLM | OpenAI GPT-4 mini selected and integrated | 1 | Nicolás |
+| pdffindugal #15 | Connect the email library | Gmail API and email library successfully integrated | 1 | Nicolás |
+| pdffindugal #17 | Create repository | GitHub repository created with proper documentation | 1 | Nicolás |
+| pdffindugal #13 | Create best UX / UI desing | UI/UX mockups completed and approved | 1 | Antonia |
+| pdffindugal #16 | Create the main dashboard | Dashboard frontend and backend fully functional | 1 | Nicolás |
+| pdffindugal #18 | Create register template | Registration page template created and styled | 1 | David |
+| pdffindugal #21 | Create for for context | Context form for AI roles created | 2 | Nicolás |
+| pdffindugal #20 | Auto Response | Automatic email response generation working | 2 | Nicolás |
+| pdffindugal #19 | Create register and Login for Users | Complete registration and login system implemented | 3-4 | David |
+| pdffindugal #10 | Choose frontend technology | Technology stack (Django + HTML/CSS/JS) selected | 1 | Nicolás |
+| pdffindugal #24 | Auto Send | Emails auto-send every 20 minutes | 4 | Nicolás |
+| pdffindugal #25 | Update the UX/UI | UI improvements for multi-account and roles | 4 | Antonia |
+| pdffindugal #11 | Create logos | Project logos created and branded | 3 | Antonia |
+| pdffindugal #22 | Connect LLM | OpenAI LLM fully integrated and working | 2 | Nicolás |
+| pdffindugal #23 | Merge the Login branch into Main | Login system merged to main branch | 4 | David |
+| pdffindugal #26 | Make a simple configuration | Role configuration system implemented | 4 | Nicolás |
+| pdffindugal #28 | Define the objective colors and brand indentity | Brand colors and identity defined | 3 | Antonia |
+
+#### **IN PROGRESS (0 Tasks)**
+
+| Task ID | Task Name | Acceptance Criteria | Sprint | Responsible |
+|---|---|---|---|---|
+| - | - | - | - | - |
+
+#### **TODO (3 Pending Tasks)**
+
+| Task ID | Task Name | Acceptance Criteria | Sprint | Responsible |
+|---|---|---|---|---|
+| pdffindugal #27 | Deploy App | Application deployed to production environment | 5 | Nicolás |
+| pdffindugal #29 | Create the wizard for tutorial | Tutorial wizard for new users created | 5 | Nicolás |
+| pdffindugal #30 | Put people to use the app | User testing and feedback collection | 5 | Nicolás/All |
+
+---
+
+**Backlog Summary**:
+- **Total Tasks**: 21
+- **Completed**: 18 (86%)
+- **In Progress**: 0
+- **Pending**: 3 (14%)
+- **Primary Contributor**: Nicolás (13 tasks - Backend, APIs, Core Features)
+- **Secondary Contributors**: David (3 tasks - Authentication), Antonia (3 tasks - Design/Branding)
 
 ---
 
