@@ -181,8 +181,6 @@ https://vimeo.com/1137363335?fl=ip&fe=ec
 - **Completed**: 18 (86%)
 - **In Progress**: 0
 - **Pending**: 3 (14%)
-- **Primary Contributor**: Nicolás (13 tasks - Backend, APIs, Core Features)
-- **Secondary Contributors**: David (3 tasks - Authentication), Antonia (3 tasks - Design/Branding)
 
 ---
 
