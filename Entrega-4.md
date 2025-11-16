@@ -56,7 +56,7 @@ This document contains all the required elements for Deliverable 4 of the ST0251
 - TemporalRule
 
 **Diagram**:
-<img width="276" height="489" alt="image" src="https://github.com/user-attachments/assets/8d4703d4-f8d0-4707-bb4b-b5b4633c5e17" />[INSERT DATA MODEL DIAGRAM HERE]
+<img width="276" height="489" alt="image" src="https://github.com/user-attachments/assets/8d4703d4-f8d0-4707-bb4b-b5b4633c5e17" />
 
 ---
 
