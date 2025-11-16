@@ -111,7 +111,7 @@ This document contains all the required elements for Deliverable 4 of the ST0251
 
 **Video Link**:
 
-[INSERT VIDEO LINK HERE]
+https://vimeo.com/1137363335?fl=ip&fe=ec
 
 ---
 
@@ -126,10 +126,6 @@ This document contains all the required elements for Deliverable 4 of the ST0251
 #### **[00:03:00] Evidence of Application Operation**
 - Demonstration of the most important functionalities
 - Feature showcase
-
-#### **[00:01:00] Product Owner / User Feedback**
-- Evidence of Product Owner's perception
-- Evidence of potential users' perception
 
 ---
 
@@ -439,7 +435,7 @@ Each team member responds to three key questions:
 
 ## Summary
 
-**Deliverable 4 Completion Status**: ✅ Complete
+**Deliverable 4 Completion Status**: Complete
 
 This deliverable documents the complete state of the FriendlyMail application including all requirements, system design, usability analysis, and project management records for the final Minimum Viable Product (MVP).
 
