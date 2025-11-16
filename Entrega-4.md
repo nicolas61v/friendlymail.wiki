@@ -146,7 +146,7 @@ This document contains all the required elements for Deliverable 4 of the ST0251
 | Task ID | Task Name | Acceptance Criteria | Sprint | Responsible |
 |---|---|---|---|---|
 | pdffindugal #12 | Create app structure | App folder structure created and organized | 1 | Nicolás |
-| pdffindugal #14 | Select LLM | OpenAI GPT-4 mini selected and integrated | 1 | Nicolás |
+| pdffindugal #14 | Select LLM | OpenAI GPT-4 mini selected and integrated | 1 | Antonia |
 | pdffindugal #15 | Connect the email library | Gmail API and email library successfully integrated | 1 | Nicolás |
 | pdffindugal #17 | Create repository | GitHub repository created with proper documentation | 1 | Nicolás |
 | pdffindugal #13 | Create best UX / UI desing | UI/UX mockups completed and approved | 1 | Antonia |
@@ -155,7 +155,7 @@ This document contains all the required elements for Deliverable 4 of the ST0251
 | pdffindugal #21 | Create for for context | Context form for AI roles created | 2 | Nicolás |
 | pdffindugal #20 | Auto Response | Automatic email response generation working | 2 | Nicolás |
 | pdffindugal #19 | Create register and Login for Users | Complete registration and login system implemented | 3-4 | David |
-| pdffindugal #10 | Choose frontend technology | Technology stack (Django + HTML/CSS/JS) selected | 1 | Nicolás |
+| pdffindugal #10 | Choose frontend technology | Technology stack (Django + HTML/CSS/JS) selected | 1 | David |
 | pdffindugal #24 | Auto Send | Emails auto-send every 20 minutes | 4 | Nicolás |
 | pdffindugal #25 | Update the UX/UI | UI improvements for multi-account and roles | 4 | Antonia |
 | pdffindugal #11 | Create logos | Project logos created and branded | 3 | Antonia |
