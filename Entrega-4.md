@@ -149,7 +149,7 @@ This document contains all the required elements for Deliverable 4 of the ST0251
 | 2 | Choose frontend technology | Technology stack (Django + HTML/CSS/JS) selected | 1 | David |
 | 3 | Create repository | GitHub repository created with proper documentation | 1 | Nicolás |
 | 4 | Connect the email library | Gmail API and email library successfully integrated | 1 | Nicolás |
-| 5 | Select LLM | OpenAI GPT-4 mini selected and integrated | 1 | Nicolás |
+| 5 | Select LLM | OpenAI GPT-4 mini selected and integrated | 1 | Antonia |
 | 6 | Create best UX / UI desing | UI/UX mockups completed and approved | 1 | Antonia |
 | 7 | Create the main dashboard | Dashboard frontend and backend fully functional | 1 | Nicolás |
 | 8 | Create register template | Registration page template created and styled | 1 | David |
