@@ -28,7 +28,7 @@ This document contains all the required elements for Deliverable 4 of the ST0251
 
 **Diagram**:
 
-[INSERT DEPLOYMENT VIEW DIAGRAM HERE]
+<img width="605" height="475" alt="image" src="https://github.com/user-attachments/assets/49adbcc3-6a48-4172-bc28-8a62c1ad5705" />
 
 ---
 
@@ -38,7 +38,7 @@ This document contains all the required elements for Deliverable 4 of the ST0251
 
 **Diagram**:
 
-[INSERT IMPLEMENTATION VIEW DIAGRAM HERE]
+<img width="599" height="351" alt="image" src="https://github.com/user-attachments/assets/e96933c5-af79-413e-ac4d-4abb3fab6067" />
 
 ---
 
@@ -56,8 +56,7 @@ This document contains all the required elements for Deliverable 4 of the ST0251
 - TemporalRule
 
 **Diagram**:
-
-[INSERT DATA MODEL DIAGRAM HERE]
+<img width="276" height="489" alt="image" src="https://github.com/user-attachments/assets/8d4703d4-f8d0-4707-bb4b-b5b4633c5e17" />[INSERT DATA MODEL DIAGRAM HERE]
 
 ---
 
