@@ -146,7 +146,7 @@ This document contains all the required elements for Deliverable 4 of the ST0251
 | # | Task Name | Acceptance Criteria | Sprint | Responsible |
 |---|---|---|---|---|
 | 1 | Create app structure | App folder structure created and organized | 1 | Nicolás |
-| 2 | Choose frontend technology | Technology stack (Django + HTML/CSS/JS) selected | 1 | Nicolás |
+| 2 | Choose frontend technology | Technology stack (Django + HTML/CSS/JS) selected | 1 | David |
 | 3 | Create repository | GitHub repository created with proper documentation | 1 | Nicolás |
 | 4 | Connect the email library | Gmail API and email library successfully integrated | 1 | Nicolás |
 | 5 | Select LLM | OpenAI GPT-4 mini selected and integrated | 1 | Nicolás |
@@ -176,7 +176,7 @@ This document contains all the required elements for Deliverable 4 of the ST0251
 |---|---|---|---|---|
 | 19 | Deploy App | Application deployed to production environment | 5 | Nicolás |
 | 20 | Create the wizard for tutorial | Tutorial wizard for new users created | 5 | Nicolás |
-| 21 | Put people to use the app | User testing and feedback collection | 5 | Nicolás/All |
+| 21 | Put people to use the app | User testing and feedback collection | 5 | Nicolás |
 
 ---
 
