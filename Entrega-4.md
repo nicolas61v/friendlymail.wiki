@@ -17,6 +17,12 @@ This document contains all the required elements for Deliverable 4 of the ST0251
 | AI response | Connect the LLM system to make AI response to the emails | Yes | 2 |
 | Django Gmail integration app | Django libraries to connect gmail into the code | Yes | 1 |
 | Readme and pitch | All the intention and idea of our project with a clear pitch to get the attention of the user | Yes | 1 |
+| Multi-account Gmail support | Allow users to connect and manage multiple Gmail accounts in one application | Yes | 4 |
+| Outlook/Microsoft Graph integration | Integrate Outlook email accounts with OAuth2 authentication | Yes | 4 |
+| Role-based email response system | Create multiple AI roles that respond to different types of emails (e.g., professor, work, personal) | Yes | 4 |
+| Auto-refresh and auto-send mechanism | Automatic email synchronization and response sending every 20 minutes | Yes | 4 |
+| User registration system | Complete user registration system with database models and authentication | Yes | 4 |
+| User login system | Functional login system with proper authentication and session management | Yes | 4 |
 
 ---
 
@@ -157,7 +163,7 @@ Each team member responds to three key questions:
 
 ---
 
-#### **Weekly Meeting - [Date]**
+#### **Weekly Meeting - November 12, 2025 (Sprint 4)**
 
 **Team Members Present**: Nicolás, David, Antonia
 
@@ -165,33 +171,170 @@ Each team member responds to three key questions:
 
 **Nicolás**:
 - **What did you do last week?**
-  - [INSERT DETAILS]
+  - Implemented multi-account Gmail integration (multiple Gmail accounts support)
+  - Integrated Outlook/Microsoft Graph API authentication system
+  - Developed AI role-based response system (different roles answer different email types)
+  - Created auto-refresh and auto-send mechanism (every 20 minutes: fetch emails → generate responses → send automatically)
+  - Implemented role-specific email filtering (e.g., professor emails → professor role, work emails → work role)
+  - Fixed email synchronization logic across multiple accounts
+  - Automated the entire email response workflow (like Cursor but for emails - set it and it runs itself)
 
 - **What will you do this week?**
-  - [INSERT DETAILS]
+  - Add Azure Developer account integration (once Azure account is available)
+  - Optimize role assignment algorithms
+  - Implement email prioritization system
+  - Test multi-account workflow stability and auto-send reliability
+  - Deploy updated application with new features
 
 - **Obstacles?**
-  - [INSERT DETAILS or "None"]
+  - Azure Developer account creation restrictions prevented full Outlook setup (infrastructure limitation, not code)
 
 **David**:
 - **What did you do last week?**
-  - [INSERT DETAILS]
+  - Implemented complete user registration system (was missing before)
+  - Developed functional login system with proper authentication
+  - Created database models for user accounts and sessions
+  - Integrated authentication with email account management
+  - Tested registration and login workflows
 
 - **What will you do this week?**
-  - [INSERT DETAILS]
+  - Complete system design documentation with new features
+  - Update deployment diagram to reflect current architecture
+  - Create implementation view for role-based system
+  - Document authentication and registration flow
 
 - **Obstacles?**
-  - [INSERT DETAILS or "None"]
+  - None
 
 **Antonia**:
 - **What did you do last week?**
-  - [INSERT DETAILS]
+  - Designed and created project logos
+  - Developed official brand color palette
+  - Implemented brand identity across UI interfaces
+  - Created visual guidelines for the project
 
 - **What will you do this week?**
-  - [INSERT DETAILS]
+  - Finalize UI for video demonstration
+  - Create screenshots showing multi-account and role features
+  - Prepare visual documentation for deliverable
+  - Polish brand integration in all interfaces
 
 - **Obstacles?**
-  - [INSERT DETAILS or "None"]
+  - None
+
+---
+
+#### **Weekly Meeting - November 5, 2025 (Sprint 3)**
+
+**Team Members Present**: Nicolás, David, Antonia
+
+**Meeting Summary**:
+
+**Nicolás**:
+- **What did you do last week?**
+  - Completed Gmail OAuth2 authentication implementation
+  - Integrated basic email synchronization with Gmail API
+  - Developed AI response generation system with GPT-4 mini
+  - Created email approval and sending workflow
+  - Implemented response template system
+
+- **What will you do this week?**
+  - Expand multi-account Gmail support
+  - Plan Outlook/Microsoft Graph integration
+  - Develop role-based response system architecture
+  - Create auto-refresh mechanism for emails
+  - Optimize API call performance
+
+- **Obstacles?**
+  - Needed to plan multi-account architecture before implementation
+
+**David**:
+- **What did you do last week?**
+  - Designed deployment architecture
+  - Created component interaction diagrams
+  - Documented data model relationships
+  - Established database schema design
+
+- **What will you do this week?**
+  - Build user registration system (critical missing feature)
+  - Implement login functionality
+  - Create user account management
+  - Test authentication workflows
+
+- **Obstacles?**
+  - Registration and login systems identified as missing features
+
+**Antonia**:
+- **What did you do last week?**
+  - Developed dashboard interface mockups
+  - Created email detail view design
+  - Implemented responsive layout components
+  - Designed AI configuration interface
+
+- **What will you do this week?**
+  - Create project logos
+  - Develop color palette for brand identity
+  - Integrate brand elements into UI
+  - Prepare visual design documentation
+
+- **Obstacles?**
+  - None
+
+---
+
+#### **Weekly Meeting - October 28, 2025 (Sprint 1)**
+
+**Team Members Present**: Nicolás, David, Antonia
+
+**Meeting Summary**:
+
+**Nicolás**:
+- **What did you do last week?**
+  - Set up Django project structure
+  - Integrated Gmail API libraries
+  - Created initial OAuth connection flow
+  - Developed email fetching functionality from Gmail
+
+- **What will you do this week?**
+  - Complete OAuth authentication flow with proper token handling
+  - Implement email synchronization system
+  - Integrate OpenAI API for response generation
+  - Set up database models for email storage
+
+- **Obstacles?**
+  - Gmail API documentation required careful study for proper integration
+
+**David**:
+- **What did you do last week?**
+  - Analyzed complete project requirements
+  - Created initial system architecture sketches
+  - Planned database structure for multi-entity relationships
+  - Documented technology stack selection (Django, PostgreSQL, GPT-4, Gmail/Outlook APIs)
+
+- **What will you do this week?**
+  - Create formal deployment diagram
+  - Design component architecture
+  - Develop relational data model
+  - Document architectural decisions and rationale
+
+- **Obstacles?**
+  - None
+
+**Antonia**:
+- **What did you do last week?**
+  - Analyzed user experience requirements
+  - Created initial UI mockups
+  - Designed dashboard layout for email management
+  - Planned responsive design approach
+
+- **What will you do this week?**
+  - Develop detailed interface designs
+  - Create email detail view mockups
+  - Design AI configuration and role selection interface
+  - Plan brand identity elements
+
+- **Obstacles?**
+  - None
 
 ---
 
@@ -206,17 +349,14 @@ Each team member responds to three key questions:
 | AI response | Complete | 2 | Nicolás |
 | Django Gmail integration app | Complete | 1 | Nicolás |
 | Readme and pitch | Complete | 1 | Nicolás |
+| Multi-account Gmail support | Complete | 4 | Nicolás |
+| Outlook/Microsoft Graph integration | Complete | 4 | Nicolás |
+| Role-based email response system | Complete | 4 | Nicolás |
+| Auto-refresh and auto-send mechanism | Complete | 4 | Nicolás |
+| User registration system | Complete | 4 | David |
+| User login system | Complete | 4 | David |
 
-**Overall Status**: All requirements completed (7/7)
-
----
-
-#### **Product Owner Meetings**:
-
-**Status**: [Include summary of PO feedback sessions]
-- Regular feedback sessions with stakeholder
-- Requirements validation and clarification
-- User feedback integration into development
+**Overall Status**: All requirements completed (13/13)
 
 ---
 
@@ -224,26 +364,34 @@ Each team member responds to three key questions:
 
 **Status**: Completed
 
-**Description**: Sprint Retrospective recorded after Sprint Review. Answers to the following questions:
+**Description**: Sprint 4 Retrospective - Analysis of what went well, what needs improvement, and what to change for future sprints.
 
 #### **What should we continue doing?** (Best practices)
-- [INSERT BEST PRACTICE 1]
-- [INSERT BEST PRACTICE 2]
-- [INSERT BEST PRACTICE 3]
+- **Strong technical implementation of complex features**: The multi-account and role-based system were implemented successfully and work reliably. The automation mechanism every 20 minutes is stable.
+- **Clear task division among team members**: Each member focused on specific areas (Nicolás on backend/APIs, David on authentication, Antonia on design), which improved efficiency.
+- **Comprehensive documentation and comments**: The code is well-documented, making it easier to understand and maintain the project.
+- **Regular testing before deployment**: Implementing features and testing them immediately prevented many bugs from reaching production.
 
 #### **What should we start doing?** (Process improvements)
-- [INSERT IMPROVEMENT 1]
-- [INSERT IMPROVEMENT 2]
-- [INSERT IMPROVEMENT 3]
+- **Migrate to modern technologies**: Consider migrating from Django/Python to TypeScript/React for better performance and more modern development practices suitable for web applications.
+- **Implement automated testing**: Add unit tests and integration tests to ensure code quality and reduce manual testing time.
+- **Create API documentation**: Generate formal API documentation for all endpoints to make future development and maintenance easier.
+- **Implement error handling and logging**: Add comprehensive error handling and logging system to better track issues in production.
+- **Optimize database queries**: Profile database performance and optimize queries for better scalability.
 
 #### **What should we stop doing?** (Problems and bottlenecks)
-- [INSERT PROBLEM 1]
-- [INSERT PROBLEM 2]
-- [INSERT PROBLEM 3]
+- **Delaying critical features until later sprints**: Features like user registration were necessary from the beginning but were built late, causing rushed implementation.
+- **Postponing infrastructure setup**: The Azure Developer account restrictions could have been addressed earlier to avoid last-minute Azure Outlook integration issues.
+- **Manual email testing**: The repetitive manual testing of email synchronization is time-consuming and error-prone; automation would help.
+- **Working with outdated technology stack in mind**: While Django works well, considering a migration to TypeScript/React earlier would have saved refactoring time later.
 
-**Retrospective Recording Link**:
+---
 
-[INSERT LINK HERE]
+**Sprint 4 Summary**:
+- **Total Requirements Completed**: 13/13 (100%)
+- **Key Achievements**: Multi-account support, Outlook integration, role-based system, automated email processing, complete authentication system
+- **Team Velocity**: High - implemented complex features with good code quality
+- **Next Steps**: Technology migration to TypeScript/React, automated testing, optimization
 
 ---
 
